@@ -1,0 +1,14 @@
+[package]
+name = "onlychat_chunk_diff_py"
+version = "0.1.0"
+edition = "2021"
+description = "PyO3 binding layer for the unsafe-free onlychat_chunk_diff Rust core"
+
+[lib]
+name = "onlychat_chunk_diff_py"
+crate-type = ["cdylib"]
+path = "src/lib.rs"
+
+[dependencies]
+onlychat_chunk_diff = { path = "../onlychat_chunk_diff" }
+pyo3 = { version = "0.30", features = ["extension-module"] }

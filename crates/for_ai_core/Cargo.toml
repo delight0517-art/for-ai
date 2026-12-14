@@ -1,0 +1,10 @@
+[package]
+name = "for_ai_core"
+version = "1.2.2"
+edition = "2021"
+description = "Cross-platform core engine for For AI (3-way non-destructive merge, twin deduplication, wikilink & Dual-OS parser)"
+
+[lib]
+name = "for_ai_core"
+crate-type = ["cdylib", "rlib"]
+path = "src/lib.rs"

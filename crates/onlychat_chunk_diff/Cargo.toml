@@ -1,0 +1,10 @@
+[package]
+name = "onlychat_chunk_diff"
+version = "0.1.0"
+edition = "2021"
+description = "Unsafe-free Stage 1 Rust bottleneck module for OnlyChat chunk splitting, SHA-256 hashing, and incremental diffing"
+
+[lib]
+name = "onlychat_chunk_diff"
+crate-type = ["rlib"]
+path = "src/lib.rs"

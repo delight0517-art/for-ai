@@ -1,0 +1,4 @@
+// Paste values from MemoSquare's Firebase setup tutorial after importing GoogleService-Info.plist.
+GOOGLE_CLIENT_ID =
+GOOGLE_SERVER_CLIENT_ID =
+GOOGLE_REVERSED_CLIENT_ID =

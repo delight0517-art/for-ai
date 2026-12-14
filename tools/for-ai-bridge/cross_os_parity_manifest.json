@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "version": "1.2.0+222",
+  "updatedAt": "2026-11-21T12:02:17Z",
+  "windowsRepo": ".",
+  "macRepo": ".",
+  "sharedSyncFiles": [
+    "lib/data/for_ai_note_store.dart",
+    "lib/services/blue_cloud_sync_service.dart",
+    "lib/services/for_ai_chunk_diff_service.dart",
+    "lib/services/for_ai_desktop_drive_service.dart",
+    "lib/services/for_ai_local_diagnostics_api.dart",
+    "lib/services/for_ai_note_history_service.dart",
+    "lib/services/for_ai_onlychat_bridge.dart",
+    "lib/services/for_ai_os_parity_service.dart",
+    "lib/ui/for_ai_chart_card.dart",
+    "lib/ui/for_ai_connector_screen.dart",
+    "lib/ui/for_ai_mac_notes_screen.dart",
+    "lib/ui/for_ai_request_screen.dart",
+    "test/for_ai_ver6_upgrade_test.dart",
+    "test/for_ai_outbox_retry_test.dart",
+    "test/for_ai_request_screen_test.dart",
+    "test/blue_cloud_cross_device_sync_test.dart",
+    "tools/for-ai-bridge/for_ai_handoff.py",
+    "tools/for-ai-bridge/for_ai_onlychat_sync.py",
+    "tools/for-ai-bridge/for_ai_cross_os_sync.py",
+    "tools/for-ai-bridge/plover_steno_sync.py",
+    "tools/for-ai-bridge/test_plover_steno_sync.py",
+    "test/for_ai_onlychat_routing_profile_test.dart",
+    "docs/PLOVER_STENO_TUTOR_ROUTING_SPEC.md",
+    "tools/for-ai-bridge/cross_os_parity_manifest.json"
+  ],
+  "preservedPlatformPaths": [
+    "lib/main.dart",
+    "macos/",
+    "ios/",
+    "android/",
+    "windows/",
+    "lib/services/for_ai_mac_connection.dart",
+    "tools/for-ai-connector/",
+    "test/for_ai_mac_notes_screen_test.dart"
+  ],
+  "features": [
+    {
+      "featureId": "onlychat-loopback-ingest",
+      "title": "OnlyChat 로컬 자동 수신 & 프로젝트별 라우팅",
+      "sourceOs": "mac",
+      "targetOs": "windows",
+      "status": "implemented",
+      "windowsVerified": true,
+      "macVerified": true,
+      "version": "1.2.0+141"
+    },
+    {
+      "featureId": "chunk-change-tracker",
+      "title": "부분(1000자) 변경 감지 & 타임스탬프 요약",
+      "sourceOs": "windows",
+      "targetOs": "mac",
+      "status": "implemented",
+      "windowsVerified": true,
+      "macVerified": true,
+      "version": "1.2.0+141"
+    },
+    {
+      "featureId": "ai-chart-cards",
+      "title": "AI 노트 내장 차트(forai-chart) 시각화",
+      "sourceOs": "windows",
+      "targetOs": "mac",
+      "status": "implemented",
+      "windowsVerified": true,
+      "macVerified": true,
+      "version": "1.2.0+141"
+    },
+    {
+      "featureId": "bluecloud-5gb-handoff",
+      "title": "Blue Cloud 노트 동기화 & 5GB Drive Handoff",
+      "sourceOs": "windows",
+      "targetOs": "mac",
+      "status": "implemented",
+      "windowsVerified": true,
+      "macVerified": true,
+      "version": "1.2.0+141"
+    },
+    {
+      "featureId": "sync-focus-ime-guard",
+      "title": "타이핑 중 동기화 포커스 이탈/커서 점프 및 한글 IME 지연 방지",
+      "sourceOs": "windows",
+      "targetOs": "mac",
+      "status": "implemented",
+      "windowsVerified": true,
+      "macVerified": true,
+      "version": "1.2.0+141"
+    },
+    {
+      "featureId": "note-history-7d-backup",
+      "title": "노트 7일 자동 백업 · 최대 5개 스냅샷 버전 복원",
+      "sourceOs": "windows",
+      "targetOs": "mac",
+      "status": "implemented",
+      "windowsVerified": true,
+      "macVerified": true,
+      "version": "1.2.0+141"
+    },
+    {
+      "featureId": "forai-local-diagnostics-api",
+      "title": "For AI 로컬 읽기 전용 진단 HTTP API (/api/health, /parity, /history)",
+      "sourceOs": "windows",
+      "targetOs": "mac",
+      "status": "implemented",
+      "windowsVerified": true,
+      "macVerified": true,
+      "version": "1.2.0+141"
+    },
+    {
+      "featureId": "delayed-feedback-outbox-retention",
+      "title": "즉시 피드백 Outbox 전송 · 3초 타임아웃 · 5분 백그라운드 재시도",
+      "sourceOs": "mac",
+      "targetOs": "windows",
+      "status": "implemented",
+      "windowsVerified": true,
+      "macVerified": true,
+      "version": "1.2.0+141"
+    },
+    {
+      "featureId": "cloudflare-429-ua-sync",
+      "title": "Cloudflare 429 회피 Browser User-Agent & 순수 온보딩 노트 보호 정리",
+      "sourceOs": "mac",
+      "targetOs": "windows",
+      "status": "implemented",
+      "windowsVerified": true,
+      "macVerified": true,
+      "version": "1.2.0+141"
+    },
+    {
+      "featureId": "cross-os-auto-sync-bridge",
+      "title": "Mac <-> Windows 공유 코드 패리티 자동 동기화 & LaunchAgent 감시자",
+      "sourceOs": "windows",
+      "targetOs": "mac",
+      "status": "implemented",
+      "windowsVerified": true,
+      "macVerified": true,
+      "version": "1.2.0+141"
+    },
+    {
+      "featureId": "plover-steno-bidirectional-sync",
+      "title": "plover_steno Mac <-> Windows 양방향 개발 내역 송신·수신·반영(apply) 파이프라인",
+      "sourceOs": "mac",
+      "targetOs": "windows",
+      "status": "implemented",
+      "windowsVerified": false,
+      "macVerified": true,
+      "version": "1.2.0+222"
+    },
+    {
+      "featureId": "plover-steno-tutor-lowcost-routing",
+      "title": "plover_steno OnlyChat(8899) + aieb 저가형 튜터 기본 라우팅 프로파일 및 연동 규격",
+      "sourceOs": "mac",
+      "targetOs": "windows",
+      "status": "implemented",
+      "windowsVerified": false,
+      "macVerified": true,
+      "version": "1.2.0+218"
+    },
+    {
+      "featureId": "plover-steno-beginner-onboarding-course",
+      "title": "속기 키보드 입문자용 디바이스 셋업·체크포인트 맵·첫 속기 단어 입력 온보딩 코스",
+      "sourceOs": "mac",
+      "targetOs": "windows",
+      "status": "implemented",
+      "windowsVerified": false,
+      "macVerified": true,
+      "version": "1.2.0+221"
+    }
+  ]
+}

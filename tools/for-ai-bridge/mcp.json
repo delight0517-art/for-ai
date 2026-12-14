@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "auto-for-ai": {
+      "command": "python3",
+      "args": [
+        "~/.for-ai/repo/tools/for-ai-bridge/auto_for_ai_mcp.py"
+      ]
+    }
+  }
+}

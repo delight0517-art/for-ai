@@ -1,0 +1,30 @@
+# Flutter / Dart / Rust
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+build-safe66/
+releases/*.app
+**/Pods/
+**/ephemeral/
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+macos/Flutter/Generated.xcconfig
+android/local.properties
+android/.gradle/
+crates/*/target/
+Cargo.lock
+
+# Python / Node / OS
+**/__pycache__/
+*.pyc
+.DS_Store
+
+# Native binaries built locally by install.sh / build_rust_core.sh
+tools/for-ai-bridge/bin/*.dylib
+tools/for-ai-bridge/*.so
+
+# Local logs & IDE state
+logs/*.log
+.cursor/
+.cursor_trace/

@@ -1,0 +1,1 @@
+{"mcpServers":{"for-ai-connector":{"command":"node","args":["~/.for-ai/repo/tools/for-ai-connector/bridge.cjs","mcp"]}}}
